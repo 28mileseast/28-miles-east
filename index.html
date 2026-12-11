@@ -170,9 +170,7 @@ section {
 /* ABOUT - PINK */
 
 .intro {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 50px;
+  display: block;
   background: var(--pink);
   color: var(--navy);
 }
@@ -182,16 +180,16 @@ section {
 }
 
 .intro h2 {
-  font-size: clamp(32px, 5vw, 60px);
-  line-height: 1.05;
-  letter-spacing: -3px;
-  margin: 0;
+  font-size: clamp(42px, 7vw, 80px);
+  line-height: 1;
+  letter-spacing: -5px;
+  margin: 20px 0;
 }
 
 .intro p {
-  font-size: 19px;
-  line-height: 1.8;
-  max-width: 650px;
+  max-width: 600px;
+  line-height: 1.7;
+  font-size: 17px;
   margin-top: 25px;
 }
 
@@ -330,8 +328,7 @@ footer {
   }
 
   .intro {
-    grid-template-columns: 1fr;
-    gap: 25px;
+    display: block;
   }
 
   .highlight h2 {
