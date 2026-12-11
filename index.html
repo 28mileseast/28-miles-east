@@ -4,10 +4,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>28 Miles East | Acoustic Covers Duo</title>
+
 <meta name="description" content="28 Miles East – an acoustic duo putting a different spin on songs you know and love.">
 
 <style>
+
+/* COLOUR PALETTE */
+
 :root {
   --navy: #101D2C;
   --amber: #F9A52B;
@@ -17,10 +22,6 @@
   --purple: #762B8F;
   --blue: #253B83;
   --cream: #F4E8D1;
-
-  --ink: var(--navy);
-  --paper: var(--cream);
-  --accent: var(--amber);
 }
 
 * {
@@ -38,26 +39,29 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
+
 /* NAVIGATION */
 
 nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 24px 7%;
+  padding: 12px 7%;
   background: var(--navy);
   color: var(--cream);
   border-bottom: 1px solid rgba(244,232,209,.15);
+  min-height: 130px;
 }
 
 .logo {
   display: flex;
   align-items: center;
+  flex-shrink: 0;
 }
 
 .logo img {
-  height: 85px;
-  width: 85px;
+  height: 110px;
+  width: 110px;
   object-fit: contain;
   display: block;
 }
@@ -76,6 +80,7 @@ nav a {
 nav a:hover {
   color: var(--amber);
 }
+
 
 /* HERO */
 
@@ -146,6 +151,7 @@ nav a:hover {
   border-radius: 50%;
 }
 
+
 /* GENERAL SECTIONS */
 
 section {
@@ -160,7 +166,8 @@ section {
   color: var(--purple);
 }
 
-/* INTRO */
+
+/* ABOUT */
 
 .intro {
   display: grid;
@@ -183,7 +190,8 @@ section {
   margin-top: 25px;
 }
 
-/* HIGHLIGHT */
+
+/* HOT PINK HIGHLIGHT */
 
 .highlight {
   background: var(--pink);
@@ -202,6 +210,7 @@ section {
   max-width: 850px;
   margin: 25px 0;
 }
+
 
 /* MUSIC */
 
@@ -226,6 +235,7 @@ section {
   line-height: 1.7;
   font-size: 17px;
 }
+
 
 /* CONTACT */
 
@@ -257,6 +267,7 @@ section {
   transform: translateY(-3px);
 }
 
+
 /* FOOTER */
 
 footer {
@@ -270,20 +281,26 @@ footer {
   gap: 15px;
 }
 
+
 /* MOBILE */
 
 @media(max-width:650px) {
 
   nav {
-    padding: 20px 6%;
-    flex-wrap: wrap;
-    gap: 18px;
+    padding: 12px 6%;
+    min-height: 100px;
+    gap: 12px;
+  }
+
+  .logo img {
+    height: 75px;
+    width: 75px;
   }
 
   nav a {
-    margin-left: 0;
-    margin-right: 12px;
+    margin-left: 8px;
     font-size: 10px;
+    letter-spacing: .5px;
   }
 
   .hero {
@@ -319,76 +336,67 @@ footer {
   footer {
     flex-direction: column;
   }
+
 }
 
 </style>
 </head>
 
+
 <body>
 
+
+<!-- NAVIGATION -->
+
 <nav>
+
   <div class="logo">
-  <img src="Main%20logo%20v2.webp"
-     alt="28 Miles East">
-</div>
+    <img src="28-miles-east-logo.webp"
+         alt="28 Miles East">
+  </div>
+
   <div>
     <a href="#about">ABOUT</a>
     <a href="#music">MUSIC</a>
     <a href="#contact">CONTACT</a>
   </div>
+
 </nav>
 
-<header class="hero">
-  <div class="circle"></div>
-  <div class="eyebrow">ACOUSTIC COVERS • LIVE MUSIC</div>
 
-  <h1>28 MILES<br><span>EAST.</span></h1>
+<!-- HERO -->
+
+<header class="hero">
+
+  <div class="circle"></div>
+
+  <div class="eyebrow">
+    ACOUSTIC COVERS • LIVE MUSIC
+  </div>
+
+  <h1>
+    28 MILES<br>
+    <span>EAST.</span>
+  </h1>
 
   <div class="hero-bottom">
-    <p>Two musicians. A different take on the songs you know and love.</p>
-    <div class="eyebrow">GOOD MUSIC. NO RULES.</div>
+
+    <p>
+      Two musicians. A different take on the songs you know and love.
+    </p>
+
+    <div class="eyebrow">
+      GOOD MUSIC. NO RULES.
+    </div>
+
   </div>
+
 </header>
 
+
+<!-- ABOUT -->
+
 <section class="intro" id="about">
-  <div class="section-label">01 / THE DUO</div>
 
-  <div>
-    <h2>Familiar songs.<br>Unexpected twists.</h2>
-
-    <p>We're 28 Miles East, an acoustic duo with a love of great songs and a knack for giving them a new lease of life. From indie favourites to pop classics and everything in between, we like our music with a little personality.</p>
-  </div>
-</section>
-
-<section class="highlight">
-  <div class="section-label">02 / THE SOUND</div>
-
-  <h2>Not quite what you expected. Exactly what you wanted.</h2>
-</section>
-
-<section class="music" id="music">
-  <div class="section-label">03 / TAKE A LISTEN</div>
-
-  <h2>HEAR IT<br>FOR YOURSELF.</h2>
-
-  <p>There's only so much you can say about music. The best thing is to hear it. More recordings and videos coming soon.</p>
-</section>
-
-<section class="contact" id="contact">
-  <div class="section-label">04 / GET IN TOUCH</div>
-
-  <h2>LET'S MAKE<br>SOME NOISE.</h2>
-
-  <p>Interested in having 28 Miles East play at your event? We'd love to hear from you.</p>
-
-  <a href="mailto:28mileseast@gmail.co.uk">GET IN TOUCH →</a>
-</section>
-
-<footer>
-  <span>© 2026 28 MILES EAST</span>
-  <span>GOOD SONGS. DIFFERENT ARRANGEMENTS.</span>
-</footer>
-
-</body>
-</html>
-```
+  <div class="section-label">
+    01 / THE DUO
