@@ -82,4 +82,417 @@ nav a:hover {
 }
 
 
-/* HERO
+/* HERO */
+
+.hero {
+  min-height: 590px;
+  padding: 90px 7% 75px;
+  background: var(--navy);
+  color: var(--cream);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 11px;
+  font-weight: bold;
+  color: var(--amber);
+}
+
+.hero h1 {
+  font-size: clamp(65px, 12vw, 150px);
+  line-height: .83;
+  letter-spacing: -9px;
+  margin: 35px 0;
+  font-weight: 900;
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 span {
+  color: var(--coral);
+}
+
+.hero-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-bottom p {
+  max-width: 390px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.circle {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  border: 1px solid rgba(249,165,43,.4);
+  border-radius: 50%;
+  right: -80px;
+  top: 100px;
+}
+
+.circle:after {
+  content: "";
+  position: absolute;
+  inset: 35px;
+  border: 1px solid rgba(246,90,61,.5);
+  border-radius: 50%;
+}
+
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 85px 7%;
+}
+
+.section-label {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--purple);
+}
+
+
+/* ABOUT - PINK */
+
+.intro {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 50px;
+  background: var(--pink);
+  color: var(--navy);
+}
+
+.intro .section-label {
+  color: var(--navy);
+}
+
+.intro h2 {
+  font-size: clamp(32px, 5vw, 60px);
+  line-height: 1.05;
+  letter-spacing: -3px;
+  margin: 0;
+}
+
+.intro p {
+  font-size: 19px;
+  line-height: 1.8;
+  max-width: 650px;
+  margin-top: 25px;
+}
+
+
+/* THE SOUND - PURPLE */
+
+.highlight {
+  background: var(--purple);
+  color: var(--cream);
+  padding: 75px 7%;
+}
+
+.highlight .section-label {
+  color: var(--amber);
+}
+
+.highlight h2 {
+  font-size: clamp(35px, 7vw, 85px);
+  line-height: .95;
+  letter-spacing: -5px;
+  max-width: 850px;
+  margin: 25px 0;
+}
+
+
+/* MUSIC - BLUE */
+
+.music {
+  background: var(--blue);
+  color: var(--cream);
+}
+
+.music .section-label {
+  color: var(--amber);
+}
+
+.music h2,
+.contact h2 {
+  font-size: clamp(42px, 7vw, 80px);
+  letter-spacing: -5px;
+  margin: 20px 0;
+}
+
+.music p {
+  max-width: 600px;
+  line-height: 1.7;
+  font-size: 17px;
+}
+
+
+/* CONTACT */
+
+.contact {
+  background: var(--navy);
+  color: var(--cream);
+}
+
+.contact .section-label {
+  color: var(--coral);
+}
+
+.contact a {
+  display: inline-block;
+  color: var(--navy);
+  background: var(--coral);
+  padding: 17px 25px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 20px;
+  transition: background .3s ease, transform .3s ease;
+}
+
+.contact a:hover {
+  background: var(--amber);
+  transform: translateY(-3px);
+}
+
+
+/* FOOTER */
+
+footer {
+  background: var(--navy);
+  color: var(--cream);
+  padding: 25px 7%;
+  border-top: 1px solid rgba(244,232,209,.2);
+  font-size: 11px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+
+/* MOBILE */
+
+@media(max-width:650px) {
+
+  nav {
+    padding: 12px 6%;
+    min-height: 100px;
+    gap: 12px;
+  }
+
+  .logo img {
+    height: 75px;
+    width: 75px;
+  }
+
+  nav a {
+    margin-left: 8px;
+    font-size: 10px;
+    letter-spacing: .5px;
+  }
+
+  .hero {
+    min-height: 550px;
+    padding: 70px 6%;
+  }
+
+  .hero h1 {
+    letter-spacing: -5px;
+  }
+
+  .hero-bottom {
+    display: block;
+  }
+
+  .circle {
+    right: -200px;
+  }
+
+  section {
+    padding: 65px 6%;
+  }
+
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .highlight h2 {
+    letter-spacing: -2px;
+  }
+
+  footer {
+    flex-direction: column;
+  }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- NAVIGATION -->
+
+<nav>
+
+  <div class="logo">
+    <img src="28-miles-east-logo.webp.png"
+         alt="28 Miles East">
+  </div>
+
+  <div>
+    <a href="#about">ABOUT</a>
+    <a href="#music">MUSIC</a>
+    <a href="#contact">CONTACT</a>
+  </div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<header class="hero">
+
+  <div class="circle"></div>
+
+  <div class="eyebrow">
+    ACOUSTIC COVERS • LIVE MUSIC
+  </div>
+
+  <h1>
+    28 MILES<br>
+    <span>EAST.</span>
+  </h1>
+
+  <div class="hero-bottom">
+
+    <p>
+      Two musicians. A different take on the songs you know and love.
+    </p>
+
+    <div class="eyebrow">
+      GOOD MUSIC. NO RULES.
+    </div>
+
+  </div>
+
+</header>
+
+
+<!-- ABOUT -->
+
+<section class="intro" id="about">
+
+  <div class="section-label">
+    01 / THE DUO
+  </div>
+
+  <div>
+
+    <h2>
+      Familiar songs.<br>
+      Unexpected twists.
+    </h2>
+
+    <p>
+      We're 28 Miles East, an acoustic duo with a love of great songs and a knack for giving them a new lease of life. From indie favourites to pop classics and everything in between, we like our music with a little personality.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- THE SOUND -->
+
+<section class="highlight">
+
+  <div class="section-label">
+    02 / THE SOUND
+  </div>
+
+  <h2>
+    Not quite what you expected. Exactly what you wanted.
+  </h2>
+
+</section>
+
+
+<!-- MUSIC -->
+
+<section class="music" id="music">
+
+  <div class="section-label">
+    03 / TAKE A LISTEN
+  </div>
+
+  <h2>
+    HEAR IT<br>
+    FOR YOURSELF.
+  </h2>
+
+  <p>
+    There's only so much you can say about music. The best thing is to hear it. More recordings and videos coming soon.
+  </p>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+  <div class="section-label">
+    04 / GET IN TOUCH
+  </div>
+
+  <h2>
+    LET'S MAKE<br>
+    SOME NOISE.
+  </h2>
+
+  <p>
+    Interested in having 28 Miles East play at your event? We'd love to hear from you.
+  </p>
+
+  <a href="mailto:28mileseast@gmail.com?subject=28%20Miles%20East%20Booking%20Enquiry">
+    GET IN TOUCH →
+  </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+  <span>© 2026 28 MILES EAST</span>
+
+  <span>GOOD SONGS. DIFFERENT ARRANGEMENTS.</span>
+
+</footer>
+
+
+</body>
+</html>
+```
