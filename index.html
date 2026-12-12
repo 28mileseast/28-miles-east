@@ -294,30 +294,38 @@ footer {
 
 @media(max-width:650px) {
 
-  /* LOGO AND MENU */
+  /* FULL WIDTH LOGO AND MENU */
 
   nav {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 12px 5% 18px;
+    padding: 0 0 18px;
     min-height: auto;
     gap: 12px;
   }
 
   .logo {
+    display: flex;
     justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 0;
   }
 
   .logo img {
-    height: 135px;
-    width: auto;
-    max-width: none;
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
   }
 
   .nav-links {
+    display: flex;
     width: 100%;
     justify-content: center;
+    align-items: center;
     gap: 24px;
   }
 
